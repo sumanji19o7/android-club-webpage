@@ -1,0 +1,399 @@
+#droidlogoblock:hover{
+    height: 150px;
+    
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: azure; /*for the whole webpage*/ 
+}
+#droidlogoblack {
+    display: block;
+    margin: 0 auto;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+}
+
+button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: block;
+    margin: 0 auto;
+    padding: 0;
+}
+
+button:hover{
+    transform: (1.2);
+}
+
+
+
+html {
+    scroll-behavior: smooth; /*scroll ka behaviour*/
+}
+
+body {
+    font-family: sans-serif; 
+    line-height: 1.6;
+}
+.welcomesec {
+    height: 75vh;
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 30%, #667eea 60%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.welcomesec::before {
+    content: '';
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+    background-size: 50px 50px;
+    animation: moveBackground 20s linear infinite;
+}
+
+.welcome-content {
+    z-index: 2;
+    position: relative;
+}
+
+.welcomesec h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    text-shadow: 3px 3px 15px rgba(0,0,0,0.5);
+    color: white;
+    animation: fadeInDown 1s ease;
+}
+
+.welcomesec p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    
+    animation: fadeInUp 1s ease 0.3s backwards;
+}
+
+.android-icon {
+    font-size: 5rem;
+    margin-bottom: 1rem;
+}
+
+@keyframes moveBackground {
+    0% {
+        transform: translate(0, 0);
+    }
+    100% {
+        transform: translate(50px, 50px);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.welcomesec { /*styling the welcome section*/
+    height: 60vh; /*vertical height for the heading and logo*/
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color:rgb(127, 0, 255);
+    text-align: center;
+    padding: 2rem;
+    position: relative;
+    box-shadow: 2px 2px 5px rgb(141, 130, 238);
+}
+
+
+
+.welcomesec h1 {
+    font-size: 60px;
+    color:rgb(127, 0, 255);
+    margin-bottom: 1rem;
+    text-shadow: 3px 3px 10px rgba(213, 7, 240, 0.596);
+    
+}
+
+.welcomesec p {
+    font-size: 1.5rem;
+}
+
+.android-icon {
+    font-size:2rem;
+}
+
+.android-icon:hover {
+    height: 150px;
+    box-shadow: 2px 2px 5px rgb(100, 37, 59);
+}
+
+.section-title {
+  border:5px rgb(100, 37, 59) ;   
+  padding: 8px 20px;           
+  border-radius: 8px;          
+  display: inline-block;   
+  background-color: #ec26441e;  
+  box-shadow: 2px 2px 5px ;  
+}
+
+
+
+.about {
+    
+    margin: auto;
+    padding: 15px 15px;
+    background: rgb(251, 133, 133);
+}
+
+.section-title {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color:rgb(127, 0, 255);
+    text-align: center;
+}
+
+.about-content {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #252323;
+}
+
+
+
+.about-content p {
+    
+    background-color: pink;
+}
+
+.about-highlights {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+    background-color: pink;
+}
+
+.highlight-card {
+    background: #0977e6;
+    padding: 2rem;
+    border-radius: 10px;
+    border-left: 5px solid #790dfd;
+    transition: transform 1s;
+    font-display: auto;
+}
+
+.highlight-card:hover {
+    transform: translateX(10px);
+    box-sizing: border-box;
+
+}
+
+.highlight-card h3 {
+    color: pink;
+    margin-bottom: 0.5rem;
+    background-color: hsla(262, 86%, 60%, 0.493);
+}
+
+.highlight-card p {
+    background-color:hsla(262, 86%, 60%, 0.603); 
+    padding: 8px;
+    border-radius: 5px;
+    color: pink;
+}
+
+/* Projects Section */
+.projects {
+    background: linear-gradient(to right, #491696, #9d5bef);
+    padding: 5rem 2rem;
+}
+
+.projects-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: linear-gradient(to right, #491696, #9d5bef);
+}
+
+.section-title{
+        background: linear-gradient(to right, #FFC0CB, #ff00e6);
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+    background: linear-gradient(to right, #491696, #9d5bef);
+}
+
+/* EDIT PROJECT CARDS BELOW */
+.projectcard {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.projectcard:hover {
+    transform: translateY(-10px);
+    font-size: 1.2em;
+    box-shadow: 0 15px 40px rgba(122, 12, 239, 0.2);
+    
+}
+
+.project-image {
+    width: 100%;
+    height: 200px;
+    background: linear-gradient(135deg, rgb(255, 192, 227) 0%, #ff0b58 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+}
+
+.project-content {
+    padding: 2rem;
+    background-color: rgb(127, 1, 246);
+    border: 10px solid rgb(137, 19, 248) ;
+
+}
+
+.project-content h3 {
+    color: #073042;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+.project-content p {
+    color: #666;
+    margin-bottom: 1rem;
+    background-color:#ff0bd2 ;
+    color: #4809e6;
+    border: 5px solid #ff0bd2 ;
+    border-radius: 10px;
+}
+
+.project-content h3{
+    background-color: #ff0bd2;
+    border: 5px solid #ff0bd2 ;
+    border-radius: 10px;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1rem;
+    background-color:#ff0bd2;
+    border: 5px solid #ff0bd2 ;
+    border-radius: 1px;
+}
+
+#sitelink{
+    background-color: #0977e6;
+}
+
+.tag {
+    background: #1181eb;
+    color: white;
+    padding: 0.3rem 0.8rem;
+    border-radius: 15px;
+    box-shadow: 2px 2px 5px cyan;
+    font-size: 0.85rem;
+
+}
+
+
+/* EDIT EVENTS BELOW */
+.event-item {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    border-left: 5px solid #4facfe;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.2);
+    transition: all 0.3s;
+    color: white;
+}
+
+.event-item:hover {
+    box-shadow: 0 8px 25px rgba(245, 87, 108, 0.4);
+    transform: translateX(10px);
+}
+
+.event-date {
+    background: #667eea;
+    color: white;
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.event-item h3 {
+    color: rgb(12, 152, 170);
+    background-color:rgb(127, 0, 255);
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+}
+
+.event-item p {
+    color: rgba(79, 12, 223, 0.9);
+    background-color: rgb(249, 5, 196);
+}
+
+/* Contact Section */
+.contact {
+    background: linear-gradient(135deg, #6b085f 0%, #3DDC84 100%);
+    color: rgb(107, 23, 159);
+    padding: 5rem 2rem;
+    text-align: center;
+}
+.contact-container {
+    max-width: 800px;
+    margin: 0;
+    background-color: #ef5e9f;
+}
+
+.contact-card h3 {
+    border: 5px solid #ff6ec7;
+    background-color: #667eea;
+    color: white;
+    padding: 1rem;
+    border-radius: 5px;
+}
+
+.contact-card p {
+    background-color: #f093fb;
+    color: #333;
+    padding: 0.5rem;
+    border-radius: 5px;
+}
